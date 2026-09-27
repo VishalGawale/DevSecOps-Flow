@@ -1,6 +1,6 @@
-# SecureDeploy - CI/CD with Security & Cloud Deployment
+# DevSecOps-Flow - CI/CD with Security & Cloud Deployment
 
-SecureDeploy is a CI/CD pipeline ensuring code quality, security, and seamless deployment to Google Cloud Run.
+DevSecOps-Flow is a CI/CD pipeline ensuring code quality, security, and seamless deployment to Google Cloud Run.
 
 ## Features
 - **Automated Testing**: Runs `pytest` on pull requests using multiple CPUs.
